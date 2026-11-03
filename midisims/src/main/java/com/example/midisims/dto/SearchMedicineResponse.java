@@ -1,9 +1,7 @@
+
 package com.example.midisims.dto;
 
-import lombok.AllArgsConstructor;
-import lombok.Getter;
-import lombok.NoArgsConstructor;
-import lombok.Setter;
+import lombok.*;
 
 import java.util.List;
 
@@ -12,7 +10,8 @@ import java.util.List;
 @AllArgsConstructor
 @NoArgsConstructor
 public class SearchMedicineResponse {
-    String medicineName;
-    String msg ;
-    List<PharmacyStockDTO> pharmacies;
+
+    private String medicineName;
+    private String msg;
+    private List<PharmacyStockDTO> pharmacies;
 }
